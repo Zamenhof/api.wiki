@@ -35,7 +35,7 @@ The billing page is available only from the main administrator account.
 From the main school administrator account or any advisor accounts with **Reports** permission, you can view the work order from the **Reports** / **Work order** page. 
 Select the date range and click **Show**. 
 In the **Work order** section, you will see one or multiple rectangles with two dates and a number in [brackets]. 
-![](https://content.screencast.com/users/nouxious/folders/Snagit/media/24b7af5c-02df-443e-8d39-f8c55362297d/2018-08-21_12-38-21.png)
+![](https://content.screencast.com/users/nouxious/folders/Snagit/media/7e73c8d9-d543-4dc2-8747-01ea5d1ae242/2018-08-21_12-38-21.png)
 
 * Each rectangle represents a cycle of 1 week from Saturday 00:00 to Friday 23:59 (GMT).
 * The number is the work order ID. An ID is assigned to one or multiple weeks.
