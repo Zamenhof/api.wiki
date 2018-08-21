@@ -8,7 +8,7 @@ The **work order** is a weekly statement that includes the following documents:
 **IMPORTANT**
 - The classes included in the work order are held from Saturday 00:00 to Friday 23:59 GMT timezone.
 - The work order is calculated in US dollars. The column with your local currency is for information purposes only.
-- A work order can consist of only one, or more weeks. 
+- A work order can consist of only one or more weeks. 
 
 ## Usage overview
 The goal of the **usage overview** is to briefly explain the total on the invoice.
