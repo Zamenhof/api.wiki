@@ -15,7 +15,7 @@
 * start (start date time. - mandatory)
 * count (number of classes to show. - mandatory)
 
-**¹** For earlier version, this student id defined timezone (either according to student time or school administrator account timezone). For v2, all time zones are according to GMT. So these 2 parameters are not required anymore.
+**¹** For earlier version, this student id defined time zone (either according to student time or school administrator account time). For v2, all time zones are according to [GMT](https://time.is/GMT) so these 2 parameters are not required anymore.
 
 **Output parameters:**
 * List of booked classes with classid, date and time , teacher and lesson information.
@@ -33,7 +33,8 @@
 * bookid (in case of a vacant slot, this will be required. - mandatory)
 * duration (required for vacant slot booking with bookid, integer, if not passed then default will be 25 minutes). 
   
-**Note:** either classid for booked group classes or bookid for available slots booking need to be used.
+**Note:**  
+Either _classid_ for booked group classes or _bookid_ for available slots booking need to be used.
 
-**Output parameters:**
+**Output parameters:**  
 If successful = the registered package data.  
