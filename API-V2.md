@@ -6,49 +6,34 @@
 **URL:** https://laplive.me/api/available-class_v2.php (staging server only).  
 
 **Input parameters:**
-* Key (school identifier for the API)
-* contentid_type (external or Zamenhof. The value can be: <none> or "ext")
-* courseid (course id for the lesson)
-* moduleid (course id for the lesson)
-* studentid[¹] (student identifier, optional)
-* studentid_type[¹] (external or Zamenhof. The value can be: <none> or "ext")
-* start (start date time)
-* count (number of classes to show)
+* Key (school identifier. - mandatory)
+* contentid_type (external or Zamenhof. The value can be: <none> or "ext". - optional)
+* courseid (course id for the lesson. - mandatory)
+* moduleid (course id for the lesson. - mandatory)
+* studentid **¹** (student identifier. - optional)
+* studentid_type **¹** (external or Zamenhof. The value can be: <none> or "ext". - optional)
+* start (start date time. - mandatory)
+* count (number of classes to show. - mandatory)
 
-[^1]: Earlier this student id was a decider of the timezone selected whether that will be according to the student timezone or school timezone, now in v2 all time and dates are according to GMT. So these 2 parameters are no more required.
+**¹** For earlier version, this student id defined timezone (either according to student time or school administrator account timezone). For v2, all time zones are according to GMT. So these 2 parameters are not required anymore.
 
-## 2. Empty virtual classroom (scaffold).
-**URL:** https://languagepanel.com/api/available-class
+**Output parameters:**
+* List of booked classes with classid, date and time , teacher and lesson information.
+* List of available slots with the available teachers for next 48 hours. In this list there is a new value named bookid
+* This bookid is required to be used inplace of classid when a booking will be proceed with the available vacant slot (instead of a booked group class). 
 
+## 2. Book class.
+**URL:** https://laplive.me/api/book-class_v2.php (staging server only). 
 
+**Input parameters:**
+* key (school identifier. - mandatory)
+* studentid (student identifier - mandatory)
+* studentid_type (external or Zamenhof. The value can be: <none> or "ext". - optional)
+* classid (available from api V2. It is required to book a particular group class. - mandatory)
+* bookid (in case of a vacant slot, this will be required. - mandatory)
+* duration (required for vacant slot booking with bookid, integer, if not passed then default will be 25 minutes). 
+  
+**Note:** either classid for booked group classes or bookid for available slots booking need to be used.
 
-
-
-
-
-
-
-
-
-
-Here is a note[¹].
-
-...
-...
-...
-...
-...
-...
-...
-...
-...
-...
-...
-...
-...
-...
-
-At the bottom:
-
-#### ¹ Note Two
-[¹]:#-note-two
+**Output parameters:**
+If successful = the registered package data.  
