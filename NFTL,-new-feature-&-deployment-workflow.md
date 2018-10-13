@@ -39,30 +39,33 @@ _An **improvement** will not change the user experience._
 5. Indispensable  
   
 _This score will give you an idea of how much we think this feature is necessary._<br/>
-_For efficiency purposes, the impact score will be defined upon request._  
+_For efficiency, the impact score will be added upon request._  
 
 ### 4. Workload  
 Number of **d**ays and/or **h**ours. 
 
-## Example  
+### Example  
 [Teacher group classes report](https://github.com/Zamenhof/public/issues/26) = Other / Improvement / Indispensable / 1h
 
 # Step 2: Approved ideas
-Approved ideas should be transferred from the **ideas** column to the **approved ideas** column. 
-We will then move the card from the **approved ideas** column to the **working** column and the card will be copied to our 
-[TeamGantt page](https://prod.teamgantt.com/gantt/schedule/?ids=1304890&public_keys=OxBUUeXD9Ll1&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=1&percent_complete=1&documents=1&comments=1&col_width=355&hide_header_tabs=0&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter=&ids=1304890), where you will see the timeline of our work.
+Approved ideas should be transferred from the **ideas** column to the **approved ideas** column. <br/>
+We will then move the card from the **approved ideas** column to the **working** column. <br/>
+The card will also be copied to our 
+[TeamGantt page](https://prod.teamgantt.com/gantt/schedule/?ids=1304890&public_keys=OxBUUeXD9Ll1&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=1&percent_complete=1&documents=1&comments=1&col_width=355&hide_header_tabs=0&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter=&ids=1304890), from where you can monitor the timeline of our work.
 
-# Step 3: Pending review
+# Step 3: Testing and approval
 
-When a feature is completed, it will be available on staging environment:<br/>
+When a feature is completed, you will receive a Github notification and it will be available on staging server:<br/>
   
 Production | Staging
 ------------ | -------------
 admin.zamenhof.net | zamdev.me
 languagepanel.com | lapdev.me
 
-If approved, Excedo user (TBD) will move the card from the Kanban board from the **Working** column to the **Tested and approved** column.  
-Otherwise, leave a comment on the feature's issue page.
+**If approved:** <br/>
+Kamil (technology perspective) or Helena (business perspective) should move the card from the _Working_ column to the _Tested and approved_ column.  <br/>
+**Otherwise:** <br/>
+Leave a comment on the feature's issue page.
 
 # Step 4: Production
 Small features will be moved to production within 24 hours <br/>
