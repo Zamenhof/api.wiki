@@ -1,3 +1,5 @@
+Read first : [NFTL, new feature & deployment workflow](https://github.com/Zamenhof/public/wiki/NFTL,-new-feature-&-deployment-workflow)
+
 # Administrator
 [How to download reports](https://github.com/Zamenhof/public/wiki/How-to-download-reports)  
 [How to postpone a group class](https://github.com/Zamenhof/public/wiki/How-to-postpone-a-group-class)  
