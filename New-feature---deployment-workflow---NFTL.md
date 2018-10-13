@@ -1,10 +1,18 @@
-# Step 1: The Idea
+### Responsibilities
+**Chris**: Step 2  
+**Kamil**: Step 3   
+**Helena**: Step 3  
+**Indra/Patrice**: Step 4    
 
-New ideas will be posted on the Zamenhof [Kanban board](https://github.com/Zamenhof/public/projects/1).
+***
 
-You are welcome to post your ideas on this page: [github.com/Zamenhof/public/issues](https://github.com/Zamenhof/public/issues).
+# Step 1: Post Ideas
 
-An idea will be presented with **four notes** that allow to quickly assess the investment in time versus the importance of a feature.
+New ideas will appear on the Zamenhof [Kanban board](https://github.com/Zamenhof/public/projects/1).
+
+Please post your ideas on this page: [github.com/Zamenhof/public/issues](https://github.com/Zamenhof/public/issues).
+
+We will add **four notes** to each idea for a quick assessment of the workload and the importance of a feature.
 
 ## 4 notes  
   
@@ -15,12 +23,12 @@ An idea will be presented with **four notes** that allow to quickly assess the i
   
 _If a feature is assigned to a member of our dev team (Other), it will **not** affect the "big picture" features (booking process, training pipeline... etc)_
 
-### 2. Functionality
+### 2. Practicality
 * Change
 * Improvement  
   
 _A **change** will affect the user (admin, teacher) and will require some instruction and/or training._<br/>
-_An **improvement** will not change the way the users are using the platform._
+_An **improvement** will not change the user experience._
 
 ### 3. Impact
 (1=least, 5=most)  
