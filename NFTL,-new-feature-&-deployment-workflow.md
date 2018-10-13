@@ -21,7 +21,7 @@ We will add **four notes** to each idea for a quick assessment of the workload a
 * Patrice
 * Other  
   
-_If a feature is assigned to a member of our dev team (Other), it will **not** affect the "big picture" features (booking process, training pipeline... etc)_
+_A feature assigned to a member of our dev team (Other), will **not** affect the "big picture" features (booking process, training pipeline... etc)._
 
 ### 2. Practicality
 * Change
@@ -38,18 +38,18 @@ _An **improvement** will not change the user experience._
 4. 
 5. Indispensable  
   
-_This score will give you an idea of how much we think this feature is necessary._<br/>
-_For efficiency, the impact score will be added upon request._  
+_The impact score will give you an idea of how much we think this feature is necessary._<br/>
+_For efficiency, the impact score description will be added upon request._  
 
 ### 4. Workload  
-Number of **d**ays and/or **h**ours. 
+The estimated number of **d**ays and/or **h**ours necessary to complete the feature. 
 
 ### Example  
 [Teacher group classes report](https://github.com/Zamenhof/public/issues/26) = Other / Improvement / Indispensable / 1h
 
 # Step 2: Approved ideas
-Approved ideas should be transferred from the **ideas** column to the **approved ideas** column. <br/>
-We will then move the card from the **approved ideas** column to the **working** column. <br/>
+Approved ideas should be transferred from the **ideas** column to the **approved ideas** column (Chris). <br/>
+We will move the card from the **approved ideas** column to the **working** column when we will start working on the approved idea. <br/>
 The card will also be copied to our 
 [TeamGantt page](https://prod.teamgantt.com/gantt/schedule/?ids=1304890&public_keys=OxBUUeXD9Ll1&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=1&percent_complete=1&documents=1&comments=1&col_width=355&hide_header_tabs=0&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter=&ids=1304890), from where you can monitor the timeline of our work.
 
@@ -63,7 +63,7 @@ admin.zamenhof.net | zamdev.me
 languagepanel.com | lapdev.me
 
 **If approved:** <br/>
-Kamil (technology perspective) or Helena (business perspective) should move the card from the _Working_ column to the _Tested and approved_ column.  <br/>
+Kamil (technology perspective) or Helena (business perspective) will move the card from the _Working_ column to the _Tested and approved_ column.  <br/>
 **Otherwise:** <br/>
 Leave a comment on the feature's issue page.
 
