@@ -1,10 +1,11 @@
 Read first : [NFTL, new feature & deployment workflow](https://github.com/Zamenhof/public/wiki/NFTL,-new-feature-&-deployment-workflow)
 
 # Administrator
+[How to delete a group class](https://github.com/Zamenhof/public/wiki/How-to-delete-a-group-class)  
 [How to download reports](https://github.com/Zamenhof/public/wiki/How-to-download-reports)  
 [How to postpone a group class](https://github.com/Zamenhof/public/wiki/How-to-postpone-a-group-class)  
 [Work Order](https://github.com/Zamenhof/public/wiki/The-work-order)  
-[Time Zone References](https://github.com/Zamenhof/public/wiki/Time-Zone-References)  
+[Time Zone References](https://github.com/Zamenhof/public/wiki/Time-Zone-References)
 
 # Developer (API)  
 [API V1](https://github.com/Zamenhof/public/wiki/API-V1)  
