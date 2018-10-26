@@ -1,0 +1,1 @@
+Difference between sequential and non-sequential
