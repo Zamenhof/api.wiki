@@ -5,7 +5,7 @@ Read first : [NFTL, new feature & deployment workflow](https://github.com/Zamenh
 [How to download reports](https://github.com/Zamenhof/public/wiki/How-to-download-reports)  
 [How to postpone a group class](https://github.com/Zamenhof/public/wiki/How-to-postpone-a-group-class)  
 [Work Order](https://github.com/Zamenhof/public/wiki/The-work-order)  
-[Time Zone References](https://github.com/Zamenhof/public/wiki/Time-Zone-References)
+[Time Zone References](https://github.com/Zamenhof/public/wiki/Time-Zone-References)   
 [How to create a course (API course IDs)](https://github.com/Zamenhof/public/wiki/How-to-create-a-course-(API-course-IDs))
 
 # Developer (API)  
