@@ -11,6 +11,7 @@ Read first : [NFTL, new feature & deployment workflow](https://github.com/Zamenh
 
 # Developer (API)  
 [API V1](https://github.com/Zamenhof/public/wiki/API-V1)  
-[API V2](https://github.com/Zamenhof/public/wiki/API-V2)
+[API V2](https://github.com/Zamenhof/public/wiki/API-V2)  
+[Remove student](https://github.com/Zamenhof/public/wiki/Remove-a-student-from-a-group)
 
 
